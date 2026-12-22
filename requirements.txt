@@ -1,4 +1,4 @@
-﻿Django==5.0.14
+Django==5.0.14
 gunicorn==21.2.0
 whitenoise==6.4.0
 
@@ -16,7 +16,7 @@ django-phonenumber-field==8.0.0
 django-simple-captcha==0.6.0
 djangorestframework==3.14.0
 
-Pillow==11.0.0
+Pillow==10.4.0
 phonenumbers==8.13.55
 
 python-dotenv==1.0.1
