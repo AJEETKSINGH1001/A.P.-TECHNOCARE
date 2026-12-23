@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provision-billing"
+version = "2.1.0"
+description = "Offline-first Indian retail POS, billing and inventory management system"
+requires-python = ">=3.12"
+dependencies = [
+  "customtkinter>=5.2.2", "SQLAlchemy>=2.0.30", "alembic>=1.13.2",
+  "Pillow>=10.4.0", "reportlab>=4.2.2", "qrcode>=7.4.2",
+  "openpyxl>=3.1.5", "pytest>=8.3.0", "pyinstaller>=6.10.0"
+]
+
+[project.scripts]
+provision-billing = "app:main"

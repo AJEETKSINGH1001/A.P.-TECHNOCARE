@@ -7,6 +7,7 @@
 {% block content %}
 
 <!-- Logout Button -->
+<!--  This is admin dashboard design fot the A.P technocare app -->
 <form method="post" action="{% url 'admin:logout' %}" style="margin-bottom: 20px;">
     {% csrf_token %}
     <button type="submit" class="btn btn-danger">
